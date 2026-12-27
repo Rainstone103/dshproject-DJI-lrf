@@ -261,4 +261,4 @@ docs/                   ← GitHub Pages 站点
 
 ## 许可
 
-MITNC，见 [LICENSE](LICENSE)。
+MIT + No Capture License (MITNC-1.1)，见 [LICENSE](LICENSE)。
