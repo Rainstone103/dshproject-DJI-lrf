@@ -181,9 +181,8 @@ moov   ← 从模板克隆，只替换各轨 stbl + 修正时长
 需要 .NET 8 SDK 或更高。
 
 ```bash
-git clone https://github.com/Yamgchenghu/dshproject.git
-cd dshproject
-git checkout DjiLrf
+git clone https://github.com/Rainstone103/dshproject-DJI-lrf.git
+cd dshproject-DJI-lrf
 
 dotnet publish src/DjiLrf.App/DjiLrf.App.csproj \
   -c Release -r win-x64 --self-contained true \
